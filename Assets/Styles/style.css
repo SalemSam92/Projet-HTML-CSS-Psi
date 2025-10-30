@@ -1,0 +1,228 @@
+*{
+    list-style: none;
+   
+}
+@keyframes icon {
+    0%{
+        transform: rotate(0);
+    }
+    25%{
+        transform: rotate(180deg);
+    }
+    50%{
+        transform: rotate(0);
+    }
+    75%{
+        transform: rotate(-180deg);
+    }
+    100%{
+        transform: rotate(0);
+    }
+
+}
+body{
+    background-color: black;
+    color: #f4f4f9;
+    
+    
+}
+
+header{
+    background-color: rgba(0, 0, 0, 0.481);
+    border: 1px solid rgba(161, 137, 2, 0.717);
+    border-radius: 10px;
+    box-shadow: 5px 5px 3px  rgba(161, 137, 2, 0.717);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    font-size: 1.1rem;
+}
+
+.burger-menu img {
+    display: none;
+    height: 100px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 20px;
+
+}
+a{
+    text-decoration: none;
+    color: #f1f1f1;
+}
+
+.section1, .section2{
+    font-size: 1rem;
+    border-top: 2px solid rgba(161, 137, 2, 0.717);
+    color: #f4f4f9;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+    width: 60%;
+    margin: 30px auto;  
+}
+.section1 img{
+    height: 300px;
+}
+p{
+    text-align: justify;
+}
+.logo-box{
+    display: flex;
+    justify-content: space-around;
+    cursor: pointer;  
+}
+.box1 img,.box2 img,.box3 img,.box4 img{
+    height: 100px;
+    animation: icon 8s infinite;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+.flex img{
+    height: 200px;
+}
+.flex p{
+    text-align: justify;
+}
+footer{
+    font-size: 1rem;
+    background-color: rgba(0, 0, 0, 0.699);
+    border: 2px solid rgba(161, 137, 2, 0.717);
+    border-radius: 10px;
+    box-shadow: 5px 5px 3px rgba(161, 137, 2, 0.717);
+    color: #f1f1f1;
+    padding: 20px;
+    text-align: center; 
+    display: flex;
+    justify-content: space-around;
+}
+.logo-social-medial{
+    border-top: 2px solid gray;
+    
+}
+.logo-social-medial img{
+    height: 100px;
+    animation: icon 8s infinite;
+    
+}
+
+ .box-img:hover{
+    transform: scale(1.2);
+    cursor: pointer; 
+}
+
+.show-langage-info{
+    font-size: 1rem;
+    background-color: rgba(0, 0, 0, 0.481);
+    border: 2px solid rgba(161, 137, 2, 0.717);
+    border-radius: 10px;
+    box-shadow: 5px 5px 3px rgba(161, 137, 2, 0.717);
+    color: #f4f4f9;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+    width: 60%;
+    margin: 30px auto; 
+    display: none;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+}
+
+.show-langage-info img{
+    width: 200px;
+
+}
+#close{
+    background-color: grey;
+    height: 30px;
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+#close p{
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+.show-nav ul {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        
+}
+
+
+@media screen and (max-width : 780px) {
+    header, nav ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .section1{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .logo-box{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .flex{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        
+    }
+    .flex p{
+        text-align: center;
+    }
+    .show-langage-info{
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    nav ul{
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        display: none;
+    }
+    .burger-menu img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+    }
+
+    .show-nav ul {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 5px;
+
+    }
+}
+@media screen and (max-width : 500px) {
+    h1{
+        text-align :justify;
+    }
+    .flex img{
+        height: 100px;
+    }
+    
+  
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nous contacter</title>
+    <link rel="stylesheet" href="../Assets/Styles/style2.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="header-logo">
+            <h2>&#9760;</h2>
+        </div>
+        <nav id="nav">
+            <div class="burger-menu" id="burger-menu">
+                <img src="../Assets/Imgs/menu-burger logo.png" alt="menu-burger-logo">
+            </div>
+            <ul>
+                <li> <a href="../index.html" target="_blank">Accueil</a></li>
+                <li><a href="#" target="_blank">A propos</a></li>
+                <li> <a href="./Pages html/Formulaire.html" target="_blank">Nous contacter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Formulaire de contact</h1>
+            <article>
+                <h2>Inscription</h2>
+                <div class="box-form">
+                    <div class="form-containner">
+                        <div class="logo-containner">
+                            <img src="../Assets/Imgs/logo_pirate-removebg-preview.png" alt="Logo pirate">
+                        </div>
+                        <form action="" id="form">
+                            <label for="lastname"></label>
+                            <input type="text" id="lastname" placeholder="Nom" autofocus>
+
+                            <label for="name"></label>
+                            <input type="text" id="name" placeholder="Prénom">
+
+                            <label for="email"></label>
+                            <input type="email" id="email" placeholder="Email">
+
+
+                            <label for="select-langage"></label>
+                            <select name="" id="select-langage">
+                                <option value="">Selectionner un language</option>
+                                <option value="">HTML</option>
+                                <option value="">CSS</option>
+                                <option value="">JavaScript</option>
+                                <option value="">PHP</option>
+                            </select>
+                            <textarea name="" id="textarea" placeholder="Vos remarques ici....."></textarea>
+
+                            <button type="submit" class="btn" id="btn1">Envoyer</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="form-info">
+
+                </div>
+            </article>
+        </section>
+        <div id="pop-up" >
+            <div class="pop-up-containner">
+                <div class="pop-up-close">
+                    <button class="close-window">&#9747;</button>
+                </div>
+                <h4>Veuillez confirmer les informations saisie </h4>
+                <button id= "confirm" >Confirmer</button>
+                
+                <div class="show-buttons">
+                    <button onclick="location.reload()" class ="validation">Confirmer</button> 
+                    <button class ="update" >Modifier</button>
+                </div>
+                
+            </div>
+            
+        </div>
+           
+    </main>
+    <script src="../Assets/JS/js2.js"></script>
+</body>
+
+</html>
